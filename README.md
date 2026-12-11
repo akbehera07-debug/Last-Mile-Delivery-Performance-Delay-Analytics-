@@ -69,7 +69,7 @@ Full write-up: [`reports/insights_and_recommendations.md`](reports/insights_and_
 ```bash
 git clone <Last-Mile-Delivery-Performance-Delay-Analytics-> && cd <Last-Mile-Delivery-Performance-Delay-Analytics->
 pip install -r requirements.txt
-# download the Olist dataset from Kaggle into data/raw/ (unzip the geolocation file)
+# download the Olist dataset from Kaggle into data/raw/ 
 ./run_all.sh          # ≈ 1 minute
 ```
 
