@@ -58,7 +58,6 @@ Full write-up: [`reports/insights_and_recommendations.md`](reports/insights_and_
 ├── src/             the same analysis as runnable scripts (+ Excel / Power BI export / scenarios)
 ├── sql/             11 analysis queries (SQLite-compatible, standard window-function SQL)
 ├── outputs/         SQL result sets (CSV)
-├── powerbi/         theme.json · dax_measures.md · powerbi_build_guide.md · (add your .pbix after building)
 ├── excel/           Last_Mile_KPI_Tracker.xlsx (formula-driven)
 ├── images/          charts used in README and reports
 ├── reports/         insights & recommendations · data-quality log · test results · scenarios
@@ -73,8 +72,7 @@ pip install -r requirements.txt
 # download the Olist dataset from Kaggle into data/raw/ (unzip the geolocation file)
 ./run_all.sh          # ≈ 1 minute
 ```
-Open `notebooks/` for the narrated analysis, or `excel/Last_Mile_KPI_Tracker.xlsx` for the tracker. To rebuild the dashboard follow
-[`powerbi/powerbi_build_guide.md`](powerbi/powerbi_build_guide.md).
+
 
 ## Limitations
 Associational (not causal) analysis of a single marketplace, 2016-2018; no carrier, weather or capacity fields; ZIP-prefix centroids make
