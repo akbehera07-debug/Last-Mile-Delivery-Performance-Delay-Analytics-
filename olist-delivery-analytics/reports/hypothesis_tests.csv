@@ -1,0 +1,11 @@
+id,question,test,statistic,p_value,effect_size_type,effect_size,effect_magnitude,finding,significant_at_0.05
+H1,Late rate differs by destination region?,Chi-square (df=4),577.58,1.1045957507272654e-123,Cramer's V,0.077,negligible,Reject H0. Northeast 12.72% and North 8.57% vs Southeast 6.12% / South 5.9%,True
+H2,Cross-state orders more likely late than same-state?,Chi-square 2x2,440.93,6.802252947143405e-98,Odds ratio,1.855,-,Reject H0. Late 8.0% cross-state vs 4.5% same-state; OR = 1.86 (95% CI 1.75-1.97),True
+H3,Delivery time differs by region?,Kruskal-Wallis,14810.02,0.0,Epsilon-squared,0.153,medium,"Reject H0. Median days: {'Center-West': 13.3, 'North': 20.2, 'Northeast': 17.3, 'South': 12.1, 'Southeast': 8.7}",True
+H4a,Distance vs delay_days (late-ness vs promise),Spearman,-17.96,0.0,rho,-0.18,small,"Weak: the promised date already scales with distance, so distance explains little *residual* delay",True
+H4b,Distance vs delivery_days (raw duration),Spearman,54.26,0.0,rho,0.543,large,Distance strongly drives raw duration - but the estimate absorbs most of it,True
+H5,Missing the seller ship-by date raises late probability?,Chi-square 2x2,2985.01,0.0,Odds ratio,4.621,-,Reject H0. Late 20.8% when ship-by missed vs 5.4% when met; OR = 4.62 (95% CI 4.35-4.90),True
+H6,Late orders receive lower review scores?,Mann-Whitney U,103305546.0,0.0,Rank-biserial r,0.638,large,Reject H0. Mean score 2.27 (late) vs 4.29 (on time),True
+H7,Nov-2017 late rate > Jan-Oct 2017?,Chi-square 2x2,870.3,2.813895151095437e-191,Odds ratio,3.669,-,Reject H0. 12.4% vs 3.7%; OR = 3.67 (95% CI 3.35-4.02),True
+H8,Multi-seller orders more likely late?,Chi-square 2x2,66.82,2.9805272188576335e-16,Odds ratio,0.14,-,"Reject H0 - but opposite to the hypothesis. Late 1.0% vs 6.9%; OR = 0.14 (0.08-0.24). Only 13 late multi-seller orders out of 1,275 - treat as a selection effect (these baskets ship faster), not a lever",True
+H9,Freight-to-value ratio differs between late and on-time orders?,Mann-Whitney U,296639237.5,0.19465281123060008,Rank-biserial r,-0.01,negligible,"Median freight/value 0.23 (late) vs 0.22 (on time): freight cost is NOT a useful predictor of lateness - it tracks distance, not service failure",False

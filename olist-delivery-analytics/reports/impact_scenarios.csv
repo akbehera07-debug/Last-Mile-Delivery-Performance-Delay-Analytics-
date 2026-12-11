@@ -1,0 +1,6 @@
+scenario,orders_in_segment,late_orders_now,late_pct_now,benchmark_late_pct,late_orders_avoided,pct_of_all_late_orders,action
+Sellers hand over parcels by the ship-by date,8711,1814,20.82,5.39,1345,20.6,Ship-by SLA with penalties/alerts; carrier-pickup scanning at 24h before limit
+17 watchlist routes perform at national late %,20417,2687,13.16,6.77,1304,20.0,"Re-calibrate promised dates, add regional carrier / cross-dock capacity on these lanes"
+North & Northeast destinations match South/Southeast,10840,1304,12.03,6.08,645,9.9,Regional fulfilment hub / second carrier for the North & Northeast
+53 'Critical' sellers perform at national late %,4236,730,17.23,6.77,443,6.8,"Seller coaching / probation, ship-from-nearest-warehouse routing"
+"Surge months (Nov-17, Feb-18, Mar-18) at Jan-Oct 2017 baseline",20846,3158,15.15,3.72,2383,36.5,"Peak-season capacity plan: pre-position stock, temporary carrier capacity, dynamic promise dates"

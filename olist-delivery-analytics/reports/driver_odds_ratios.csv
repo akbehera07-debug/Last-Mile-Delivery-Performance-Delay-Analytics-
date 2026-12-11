@@ -1,0 +1,16 @@
+feature,odds_ratio_per_sd,ci_low,ci_high,significant
+seller handling days,1.8315,1.7929,1.8888,True
+orders in prior 7 days (congestion),1.4918,1.457,1.5258,True
+distance_km (log),1.3654,1.2952,1.4212,True
+dest: Northeast,1.2776,1.2621,1.3314,True
+dest: North,1.1432,1.1098,1.1707,True
+seller missed ship-by,1.1173,1.0856,1.1376,True
+parcel weight (log g),1.0884,1.0429,1.1057,True
+basket value (log R$),1.0095,0.9658,1.0443,False
+freight/value ratio,0.9989,0.969,1.0346,False
+dest: South,0.9623,0.9376,0.9856,True
+dest: Center-West,0.9588,0.9336,0.99,True
+items in order,0.9074,0.8733,0.9367,True
+multi-seller order,0.8394,0.7899,0.8923,True
+same-state route,0.6365,0.6057,0.6546,True
+promised lead time (days),0.4254,0.4052,0.4387,True

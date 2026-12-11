@@ -1,0 +1,6 @@
+delay_bucket,reviewed_orders,avg_review_score,pct_1_2_star,pct_5_star,vs_avg_of_buckets
+Early,88163,4.29,9.22,62.44,1.21
+On time (due day),1280,4.03,12.42,50.63,0.95
+Late 1-3d,1852,3.29,32.13,33.15,0.21
+Late 4-7d,1748,2.1,67.68,14.07,-0.98
+Late 8d+,2781,1.7,79.29,7.01,-1.39

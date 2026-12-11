@@ -1,0 +1,2 @@
+delivered_orders,on_time_delivery_pct,late_pct,avg_delay_days_all_orders,avg_days_late_when_late,avg_delivery_days,avg_promised_days,avg_freight_per_order,freight_pct_of_item_value,avg_review_score
+96470,93.23,6.77,-11.88,10.62,12.56,23.74,22.79,16.63,4.16
