@@ -1,6 +1,0 @@
-customer_region,orders,late_orders,on_time_pct,late_pct,gap_vs_national_pp,share_of_all_late_orders,share_of_all_orders,late_rank,avg_days_late,avg_delivery_days,avg_freight,freight_pct_of_item_value,avg_review
-Northeast,9044,1150.0,87.28,12.72,5.94,17.6,9.37,1,12.43,20.01,35.99,21.74,3.97
-North,1796,154.0,91.43,8.57,1.8,2.36,1.86,2,13.49,22.59,41.35,22.71,4.03
-Center-West,5624,367.0,93.47,6.53,-0.25,5.62,5.83,3,9.43,15.02,26.49,17.59,4.13
-Southeast,66193,4048.0,93.88,6.12,-0.66,61.95,68.62,4,10.42,10.75,19.84,15.19,4.18
-South,13813,815.0,94.1,5.9,-0.87,12.47,14.32,5,9.08,14.03,24.35,17.68,4.19

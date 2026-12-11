@@ -1,4 +1,0 @@
-handoff_status,orders,late_orders,late_pct,share_of_all_late_orders,avg_days_late,avg_handling_days,avg_transit_days,avg_promised_days
-1. Seller missed ship-by date,8711,1814.0,20.82,27.76,9.85,9.72,9.89,24.82
-2. Seller shipped on time,87593,4717.0,5.39,72.19,10.92,2.59,9.28,23.63
-3. Unknown (timestamp issue),166,3.0,1.81,0.05,4.33,,,22.25
