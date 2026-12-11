@@ -1,0 +1,30 @@
+table,issue,rows_affected,action
+orders,duplicate order_id,0,none found - key is unique
+orders,status=delivered but delivery date missing,8,excluded from delivery KPIs (cannot compute delay)
+orders,delivery date present on non-delivered status,6,excluded from delivery KPIs (status contradicts timestamp)
+orders,carrier pickup timestamp earlier than purchase,166,stage durations set to NaN; order kept for on-time KPI
+orders,customer delivery earlier than carrier pickup,23,transit duration set to NaN; order kept for on-time KPI
+orders,approval timestamp missing,160,approval duration left NaN (not imputed)
+orders,estimated date before purchase,0,none - no action
+order_items,full-row duplicates,0,none found
+order_items,price <= 0,0,none found
+order_items,freight_value = 0,383,kept (free-shipping promotions)
+order_items,order_id not in orders,0,none - FK intact
+orders,orders with no items,775,kept in master with NaN item fields (mostly unavailable / cancelled)
+products,misspelled column names (lenght),2,renamed to *_length
+products,missing category/name/description/photos,610,category -> 'unknown'
+products,missing weight/dimensions,2,left NaN (2 products)
+products,categories missing English translation,13,fell back to Portuguese name
+order_items,orders fulfilled by >1 seller,1278,attributed to primary seller (highest item value) for order-level KPIs; seller KPIs use order x seller grain
+reviews,duplicate review_id,814,see below
+reviews,orders with >1 review,551,kept latest review_answer_timestamp per order
+reviews,review score outside 1-5,0,none found
+reviews,comment title/message empty,58247,free text not needed for this analysis - dropped
+payments,payment_type = 'not_defined' / payment_value = 0,9,kept (voucher / zero-value rows); payment not used as a delay driver
+geolocation,full-row duplicates,261831,dropped
+geolocation,coordinates outside Brazil bounding box,33,dropped
+customers,state code not in the 27 Brazilian UFs,0,none found
+sellers,state code not in the 27 Brazilian UFs,0,none found
+customers,ZIP prefix with no geolocation match,279,distance left NaN (not imputed)
+sellers,ZIP prefix with no geolocation match,7,distance left NaN
+customers,repeat customers (customer_unique_id appears >1 time),3345,customer_id is per-order; customer_unique_id used for person-level counts
